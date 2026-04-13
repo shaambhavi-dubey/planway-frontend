@@ -101,7 +101,7 @@ export function ChatInput({
               adjustHeight();
             }}
             onKeyDown={handleKeyDown}
-            placeholder="Message SuperAgent..."
+            placeholder="Message Planway..."
             rows={1}
             disabled={disabled}
             className={cn(
@@ -127,7 +127,7 @@ export function ChatInput({
         </div>
 
         <p className="mt-2 text-center text-[11px] text-muted-foreground/60">
-          SuperAgent may produce inaccurate information. Verify important
+          Planway may produce inaccurate information. Verify important
           details.
         </p>
       </div>

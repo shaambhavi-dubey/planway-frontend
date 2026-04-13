@@ -1,6 +1,6 @@
-# 🤖 AI Superagent - ACM Build Your Resume (BYR)
+# 🤖 Planway
 
-Welcome to the official repository for the **AI Superagent**! This project was built as the major showcase project for the ACM Club's **Build Your Resume (BYR)** series, focusing on practical applications of cutting-edge AI technologies.
+Welcome to the official repository for **Planway**!
 
 This repository serves as an open-source foundation for students, developers, and AI enthusiasts to learn, experiment, and contribute to a real-world AI application.
 
@@ -36,9 +36,9 @@ Navigate to the frontend directory and install dependencies.
 
 ```bash
 # Clone the repo and navigate to the backend
-git clone https://github.com/ACM-PDEU-Student-Chapter/superagent.git
+git clone https://github.com/shaambhavi-code/planway-frontend.git
 
-cd superagent
+cd planway-frontend
 
 npm i
 

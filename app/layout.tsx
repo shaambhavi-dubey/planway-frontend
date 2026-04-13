@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SuperAgent",
+  title: "Planway",
   description: "AI-powered chat assistant with tool execution capabilities",
 };
 

@@ -1,6 +1,6 @@
-# 🤝 Contributing to AI Superagent
+# 🤝 Contributing to Planway
 
-Thank you for your interest in contributing to **AI Superagent – ACM Build Your Resume (BYR)**! We welcome contributions from students, developers, and AI enthusiasts who want to help improve this project.
+Thank you for your interest in contributing to **Planway**! We welcome contributions from students, developers, and AI enthusiasts who want to help improve this project.
 
 This document outlines the guidelines and best practices to help you contribute effectively.
 
@@ -39,8 +39,8 @@ Click the **Fork** button at the top-right corner of this repository to create y
 
 ### 2. Clone Your Fork
 ```bash
-git clone [https://github.com/YOUR-USERNAME/superagent-repo.git](https://github.com/YOUR-USERNAME/superagent-repo.git)
-cd superagent-repo
+git clone https://github.com/YOUR-USERNAME/planway-frontend.git
+cd planway-frontend
 
 ```
 
@@ -173,7 +173,7 @@ If you find a bug or want to suggest an enhancement:
 
 ## 🙌 Thank You
 
-Every contribution — big or small — helps improve this project. We appreciate your effort and dedication to making **AI Superagent** the best it can be.
+Every contribution — big or small — helps improve this project. We appreciate your effort and dedication to making **Planway** the best it can be.
 
 **Let’s build something amazing together!** 🚀
 

@@ -34,7 +34,7 @@ export function UserIdDialog({ onSubmit }: UserIdDialogProps) {
 
           <div className="text-center">
             <h3 className="text-lg font-semibold text-foreground">
-              Welcome to SuperAgent
+              Welcome to Planway
             </h3>
             <p className="mt-1 text-sm text-muted-foreground">
               Enter your user ID to get started.

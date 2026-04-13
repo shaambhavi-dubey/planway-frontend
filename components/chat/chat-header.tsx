@@ -18,7 +18,7 @@ export function ChatHeader({ onNewChat, connectionStatus }: ChatHeaderProps) {
         <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-linear-to-br from-primary to-primary/80 shadow-sm">
           <Sparkles className="h-4 w-4 text-primary-foreground" />
         </div>
-        <h1 className="text-base font-semibold text-foreground">SuperAgent</h1>
+        <h1 className="text-base font-semibold text-foreground">Planway</h1>
         <span
           className={cn(
             "flex items-center gap-1.5 rounded-full px-2 py-0.5 text-xs font-medium",
